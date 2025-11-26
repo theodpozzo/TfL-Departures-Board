@@ -36,28 +36,6 @@ The script handles:
 
 ## Project Structure
 
-```
-cooltown/
-    main.go
-    cooltown/
-        cooltown.go
-search/
-    main.go
-    api_key.txt
-    search/
-        search.go
-tracks/
-    main.go
-    tracks/
-        tracks.go
-    repository/
-        repository.go
-        track.go
-    tmp/
-        test.db
-```
-
-
 
 ```
 chrome/              
